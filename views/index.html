@@ -3,17 +3,95 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resume Website - Test Page</title>
-  <!-- Express serves files in 'public' from the root URL '/' -->
+  <title>Your Name - Resume</title>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <div class="card">
-    <h1>Server & CSS Connected</h1>
-    <p>
-      If you see a white centered card on a light gray background with a green badge below, your Node.js server, HTML view, and public stylesheet are all working.
-    </p>
-    <span class="badge">Status: Ready to Build</span>
-  </div>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="/" class="nav-brand">Adam Schumperli</a>
+      <ul class="nav-links">
+        <li><a href="/" class="active">Meet Me</a></li>
+        <li><a href="/experiences">My Experiences</a></li>
+        <li><a href="/projects">My Projects</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="card profile-header">
+      <img src="/face.jpg" alt="Profile Photo" class="profile-pic" onerror="this.src='https://via.placeholder.com/130?text=Photo'">
+      <div class="profile-info">
+        <h1>Adam Richard Schumperli</h1>
+        <p class="subtitle">Currently Student at UCR</p>
+        <div class="contact-links">
+          <span>Email: <a href="mailto:adam.schumperlid8@gmail.com">adam.schumperlid8@gmail.com</a></span>
+          <span>Phone: (909)379-8303</span>
+          <span>Address: 3959 Currant Ln | San Bernardino, CA | 92407</span>
+          <a href="https://github.com/SchumpyA" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/adam-schumperli-1b9793374/" target="_blank">LinkedIn</a>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+        <h2>Education</h2>
+        <ul>
+            <li>
+            <strong>University of California, Riverside:</strong> Riverside, CA
+            <ul>
+                <li>
+                <strong>Bachelor of Science</strong>, Computer Science, Expected in 06/2028
+                <ul>
+                    <li>Member of UCR ACM</li>
+                    <li>Dean’s Honors List (Winter 2025, Spring 2025, Fall 2025, Winter 2026)</li>
+                    <li>Chancellor’s Honors List (Spring 2026)</li>
+                </ul>
+                </li>
+            </ul>
+            </li>
+
+            <li>
+            <strong>Los Osos High School:</strong> Rancho Cucamonga
+            <ul>
+                <li>
+                <strong>High School Diploma</strong>, 06/2024
+                <ul>
+                    <li>Completed AP courses in Computer Science Principles, Computer Science A, World History, and United States History</li>
+                    <li>4.22 GPA</li>
+                </ul>
+                </li>
+            </ul>
+            </li>
+        </ul>
+    </section>
+
+    <section class="card">
+      <h2>Professional Summary</h2>
+        <h4>
+            I am a Computer Science Major currently studying at UCR. I have many different experiences working with teams 
+            to achieve goals. I also know how to code in C++, Python, (NodeJS) JavaScript, and HTML, though I am most 
+            proficient in C++ 
+        </h4>
+    </section>
+
+    <section class="card">
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <span class="skill-tag">Teamwork & Collaboration</span>
+        <span class="skill-tag">Problem-Solving</span>
+        <span class="skill-tag">Computer Skills </span>
+        <span class="skill-tag">Teaching</span>
+        <span class="skill-tag">Event Setup </span>
+        <span class="skill-tag">C++</span>
+        <span class="skill-tag">HTML & CSS</span>
+        <span class="skill-tag">JavaScript(Node.js)</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Git & GitHub</span>
+        <!-- Add or edit your own skill tags here -->
+      </div>
+    </section>
+  </main>
 </body>
 </html>

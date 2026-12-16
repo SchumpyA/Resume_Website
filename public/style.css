@@ -6,40 +6,195 @@
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  background-color: #f4f6f8;
-  color: #1f2937;
+  background-color: #f8fafc;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* Top Navbar */
+.navbar {
+  background-color: #0f172a;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 900px;
+  margin: 0 auto;
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
-  min-height: 100vh;
+}
+
+.nav-brand {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffffff;
+  border-bottom: 2px solid #38bdf8;
+  padding-bottom: 4px;
+}
+
+/* Main Page Layout */
+.container {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
 }
 
 .card {
   background: #ffffff;
-  padding: 2.5rem;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  text-align: center;
-  max-width: 480px;
-}
-
-h1 {
-  color: #111827;
-  margin-bottom: 0.75rem;
-}
-
-p {
-  color: #4b5563;
-  line-height: 1.5;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
   margin-bottom: 1.5rem;
 }
 
-.badge {
-  display: inline-block;
-  background-color: #dcfce7;
-  color: #166534;
-  font-weight: 600;
-  font-size: 0.875rem;
-  padding: 0.35rem 0.85rem;
+/* Basic Resume / Profile Section */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: nowrap; /* Forces image and text to stay side-by-side */
+}
+
+.profile-pic {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #e2e8f0;
+  border: 3px solid #38bdf8;
+  flex-shrink: 0; /* Prevents the circle from squishing into an oval */
+}
+
+.profile-info {
+  flex: 1; /* Allows text block to take up all remaining horizontal space */
+  min-width: 0;
+}
+
+.subtitle {
+  color: #475569;
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.95rem;
+}
+
+.contact-links a {
+  color: #0284c7;
+  text-decoration: none;
+}
+
+.contact-links a:hover {
+  text-decoration: underline;
+}
+
+/* Skills Grid */
+h2 {
+  color: #0f172a;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.skill-tag {
+  background-color: #e0f2fe;
+  color: #0369a1;
+  padding: 0.4rem 0.9rem;
   border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Experience & Project Items */
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.item-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.item-meta {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.card ul {
+  margin-left: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.card li {
+  margin-bottom: 0.35rem;
+}
+
+.project-links {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  background-color: #0f172a;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #0f172a;
+  border: 1px solid #0f172a;
+}
+
+@media (max-width: 600px) {
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .contact-links {
+    justify-content: center;
+  }
 }

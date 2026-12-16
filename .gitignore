@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Environment variables (for API keys or passwords later)
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
